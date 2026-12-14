@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">J-2 Assistente</string>
+    <string name="assistant_title">J-2 Assistente Neural</string>
+    <string name="system_ready">Sistema Online. Todas as sub-rotinas operacionais.</string>
+    <string name="input_hint">Fale ou digite uma diretriz…</string>
+    <string name="listening_status">Ouvindo entrada de voz…</string>
+    <string name="processing_status">Processando pelo motor neural…</string>
+    <string name="tools_status">Ferramentas Modulares: Online</string>
+    <string name="camera_permission_rationale">O J-2 necessita de acesso à câmera para processar dados visuais.</string>
+    <string name="audio_permission_rationale">O J-2 necessita de acesso ao microfone para comunicação por voz.</string>
+</resources>

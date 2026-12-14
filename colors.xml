@@ -1,0 +1,11 @@
+<resources>
+    <color name="j2_dark_bg">#050B14</color>
+    <color name="j2_surface">#0B192C</color>
+    <color name="j2_surface_light">#1E3E62</color>
+    <color name="j2_primary_cyan">#00E5FF</color>
+    <color name="j2_glow_blue">#0077FF</color>
+    <color name="j2_text_primary">#E2F1FF</color>
+    <color name="j2_text_secondary">#7BA4C7</color>
+    <color name="j2_accent_red">#FF3B5C</color>
+    <color name="j2_accent_green">#00FF88</color>
+</resources>
